@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Tailwind Test</title>
+  <link href="output.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"rel="stylesheet">
+
+</head>
+<body class="bg-black text-white">
+<div class="flex container mx-auto">
+  <div class="first  w-[70%]">
+    <div class="logo invert my-4">
+    <svg viewBox="0 0 24 24" aria-hidden="true" class="w-8 m-auto r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-lrsllp r-18jsvk2 r-16y2uox r-8kz0gk"><g><path d="M21.742 21.75l-7.563-11.179 7.056-8.321h-2.456l-5.691 6.714-4.54-6.714H2.359l7.29 10.776L2.25 21.75h2.456l6.035-7.118 4.818 7.118h6.191-.008zM7.739 3.818L18.81 20.182h-2.447L5.29 3.818h2.447z"></path></g></svg>
+    </div>
+    <div class=" sticky top-0 slidbar flex items-center flex-col ">
+      <ul class="flex flex-col space-y-3 ">
+        <li class="flex justify-start items-center gap-3 w-fit hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover:rounded-full"><span class="material-symbols-outlined">home</span><span class="hidden md:block">home</span></li>
+        <li class="flex justify-start items-center gap-3 w-fit hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover:rounded-full"><span class="material-symbols-outlined">search</span> <span class="hidden md:block">explore</span></li>
+        <li class="flex justify-start items-center gap-3 w-fit hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover:rounded-full"><span class="material-symbols-outlined">notifications</span><span class="hidden md:block"> Notification</span></li>
+        <li class="flex justify-start items-center gap-3 w-fit hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover:rounded-full"><span class="material-symbols-outlined">Lists</span><span class="hidden md:block">Lists</span></li>
+        <li class="flex justify-start items-center gap-3 w-fit hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover:rounded-full"><span class="material-symbols-outlined">Bookmarks</span> <span class="hidden md:block">Bookmarks</span></li>
+        <li class="flex justify-start items-center gap-3 w-fit hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover:rounded-full"><span class="material-symbols-outlined">communication</span> <span class="hidden md:block">Comunities</span></li>
+        <li class="flex justify-start items-center gap-3 w-fit hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover:rounded-full"><span class="material-symbols-outlined">superscript</span> <span class="hidden md:block">Premium</span></li>
+        <li class="flex justify-start items-center gap-3 w-fit hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover:rounded-full"><span class="material-symbols-outlined">contacts_product</span> <span class="hidden md:block">Profile</span></li>
+        <li class="flex justify-start items-center gap-3 w-fit hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover:rounded-full"><span class="material-symbols-outlined"> More</span><span class="hidden md:block"> More</span></li>
+        <li style="margin: 8px;">    <div class="button ">
+        <button class="bg-blue-600 text-white px-11 text-2xl rounded-full py-2 hidden md:block">Posts</button>
+        <button class="bg-blue-600 text-white px-2 text-2xl rounded-full py-1 md:hidden"><span class="material-symbols-outlined">edit</span></button>
+           </div>
+        </li>
+      </ul>
+    </div> 
+  </div>
+  <div class="second   w-full border-x-gray-500 border-y-black border-[1px]" >
+    <div class="top flex p-3 relative">
+      <div class="absolute w-16 h-1 rounded-full bg-blue-500 bottom-0 left-[19%] z-10"></div>
+      <div class="left  w-1/2 flex justify-center font-bold text-xl">For you</div>
+      <div class="right w-1/2 flex justify-center font-bold text-xl">Following</div>
+      <div class="setting mx-2"><span class="material-symbols-outlined">settings</span></div>
+    </div>
+     <div class="h-[1px] w-full bg-gray-700"></div>
+     <div class="whatsishappening flex gap-4">
+      <div class="img ">
+        <img class="rounded-full w-14" src="pic/logo.png" alt="">
+      </div>
+      <input class="w-full bg-black text-white outline-none" type="text" placeholder="whats is happenings?">
+     </div>
+      <div class="text-blue-600 flex items-center mx-10 gap-3 cursor-pointer">
+      <span class="material-symbols-outlined">globe_asia</span>
+      <span>Everyone can repley</span>
+      </div>
+      <div class="blueicons flex gap-2items-center mx-10 gap-3 my-3 text-blue-600">
+        <span class="material-symbols-outlined cursor-pointer">image</span>
+        <span class="material-symbols-outlined cursor-pointer">gif_box</span>
+        <span class="material-symbols-outlined cursor-pointer">motion_photos_auto</span>
+        <span class="material-symbols-outlined cursor-pointer">ballot</span>
+        <span class="material-symbols-outlined cursor-pointer">sentiment_dissatisfied</span>
+        <span class="material-symbols-outlined cursor-pointer">calendar_clock</span>
+      </div>
+      <div class="h-[1px] w-full bg-gray-700 my-4"></div>
+       <div class="posts">
+        <div class="post">
+          <div class="flex">
+          <div class="img m-4">
+            <img src="pic/logo5.png" alt="logo5">
+          </div>
+          <div class="content ">
+           <span class="font-bold text-white hover:underline cursor-pointer"> tut-ml </span>
+           <span class="text-gray-500">@elonmusk .4h</span>
+           <div class="my-3">Recently there have been many MCP vs. Function Calling
+             articles floating around. Let’s simplify.</div>
+           <div class="postimg ">
+            <img style="height: 25rem; width: 25rem;" class="rounded-xl" src="pic/logo4.jfif" alt="">
+           </div>
+            <div class="icons my-3 ms-3 flex justify-around text-gray-600 ">
+          <div class="icon flex items-center hover:text-blue-500">
+           <span class="material-symbols-outlined">chat_bubble</span>1k
+          </div>
+          <div class="icon flex items-center hover:text-blue-500">
+           <span class="material-symbols-outlined">repeat</span>500
+          </div>
+          <div class="icon flex items-center hover:text-blue-500">
+           <span class="material-symbols-outlined">favorite</span>15k
+          </div>
+          <div class="icon flex items-center hover:text-blue-500">
+           <span class="material-symbols-outlined">bar_chart</span>100k
+          </div>
+          </div>
+        </div>
+          </div>
+        </div>
+        </div>
+        <div class="h-[1px] w-full bg-gray-700"></div>
+          <div class="posts">
+        <div class="post">
+          <div class="flex">
+          <div class="img m-4 ">
+          <img src="pic/logo5.png" alt="logo5">
+          </div>
+          <div class="content ">
+           <span class="font-bold text-white hover:underline cursor-pointer"> tut-ml </span>
+           <span class="text-gray-500">@elonmusk .4h</span>
+           <div class="my-3">Recently there have been many MCP vs. Function Calling
+             articles floating around. Let’s simplify.</div>
+           <div class="postimg ">
+            <img style="height: 25rem; width: 25rem;" class="rounded-xl" src="pic/logo7.jfif" alt="">
+           </div>
+            <div class="icons my-3 ms-3 flex justify-around text-gray-600">
+          <div class="icon flex items-center hover:text-blue-500">
+           <span class="material-symbols-outlined">chat_bubble</span>1k
+          </div>
+          <div class="icon flex items-center hover:text-blue-500">
+           <span class="material-symbols-outlined">repeat</span>500
+          </div>
+          <div class="icon flex items-center hover:text-blue-500">
+           <span class="material-symbols-outlined">favorite</span>15k
+          </div>
+          <div class="icon flex items-center hover:text-blue-500">
+           <span class="material-symbols-outlined">bar_chart</span>100k
+          </div>
+          </div>
+        </div>
+          </div>
+        </div>
+        </div>
+        <div class="h-[1px] w-full bg-gray-700"></div>
+          <div class="posts">
+        <div class="post">
+          <div class="flex">
+          <div class="img m-4">
+            <img src="pic/logo5.png" alt="logo5">
+          </div>
+          <div class="content ">
+           <span class="font-bold text-white hover:underline cursor-pointer"> tut-ml </span>
+           <span class="text-gray-500">@elonmusk .4h</span>
+           <div class="my-3">Recently there have been many MCP vs. Function Calling
+             articles floating around. Let’s simplify.</div>
+           <div class="postimg ">
+            <img style="height: 25rem; width: 25rem;" class="rounded-xl" src="pic/logo8.jfif" alt="">
+           </div>
+            <div class="icons my-3 ms-3 flex justify-around text-gray-600">
+          <div class="icon flex items-center hover:text-blue-500">
+           <span class="material-symbols-outlined">chat_bubble</span>1k
+          </div>
+          <div class="icon flex items-center hover:text-blue-500">
+           <span class="material-symbols-outlined">repeat</span>500
+          </div>
+          <div class="icon flex items-center hover:text-blue-500">
+           <span class="material-symbols-outlined">favorite</span>15k
+          </div>
+          <div class="icon flex items-center hover:text-blue-500">
+           <span class="material-symbols-outlined">bar_chart</span>100k
+          </div>
+          </div>
+        </div>
+          </div>
+        </div>
+        </div>
+        <div class="h-[1px] w-full bg-gray-700 my-3"></div>
+      </div>
+
+  <div class=" third w-full hidden md:block">
+    <div class="search m-3">
+      <input type="text" class=" w-1/2 rounded-full bg-[#16181c] text-white px-4 py-2" placeholder="search">
+    </div>
+
+    <div class="whats  m-3 bg-[#16181c] w-1/2 py-5 rounded-xl space-y-3">
+      <h1 class="text-xl font-bold px-3">whats happenings</h1>
+
+      <div class="item p-3 hover:bg-gray-800 cursor-pointer px-3">
+        <div class="text-sm text-gray-200">trending in pakistan</div>
+        <div class="font-bold">#learning</div>
+        <div class="text-sm text-gray-200">40.2k posts</div>
+      </div>
+
+       <div class="item p-3 hover:bg-gray-800 cursor-pointer px-3">
+        <div class="text-sm text-gray-200">trending in pakistan</div>
+        <div class="font-bold">#webdevelopment</div>
+        <div class="text-sm text-gray-200">40.2k posts</div>
+      </div>
+
+       <div class="item p-3 hover:bg-gray-800 cursor-pointer px-3">
+        <div class="text-sm text-gray-200">trending in pakistan</div> 
+        <div class="font-bold">#youtube</div>
+        <div class="text-sm text-gray-200">40.2k posts</div>
+      </div>
+
+       <div class="item p-3 hover:bg-gray-800 cursor-pointer px-3">
+        <div class="text-sm text-gray-200">trending in pakistan</div>
+        <div class="font-bold">#course</div>
+        <div class="text-sm text-gray-200">40.2k posts</div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
+ 
